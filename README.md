@@ -50,3 +50,5 @@ github-human-code/
 ```
 
 `SKILL.md` contains the actual agent instructions. The README is only for people browsing the repository.
+
+Thanks to a smart coworker who gave me this idea. :)
